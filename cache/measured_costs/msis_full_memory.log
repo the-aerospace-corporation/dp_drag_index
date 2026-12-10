@@ -1,0 +1,31 @@
+Reading SP3: SW_OPER_SP3ACOM_2__20240501T235942_20240502T235942_0203.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240502T235942_20240503T235942_0203.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240503T235942_20240504T235942_0203.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240504T235942_20240505T235942_0203.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240505T235942_20240506T235942_0203.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240506T235942_20240507T235942_0201.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240507T235942_20240508T235942_0201.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240508T235942_20240509T235942_0201.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240509T235942_20240510T235942_0201.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240510T235942_20240511T235942_0201.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240511T235942_20240512T235942_0201.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240512T235942_20240513T235942_0201.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240513T235942_20240514T235942_0201.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240514T235942_20240515T235942_0201.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240515T235942_20240516T235942_0201.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240516T235942_20240517T235942_0201.sp3
+[memory] ephemeris_prop_window        environment    peak=     0.813 MB  retained=     0.118 MB
+[memory] ephemeris_fit_window         environment    peak=     0.817 MB  retained=     0.122 MB
+[memory] space_weather_load           environment    peak=    10.580 MB  retained=     2.447 MB
+[MSIS fit] Fit window: 2024-05-02 00:00:00 -> 2024-05-09 00:00:00
+[MSIS fit] Fit span: 7.00 days
+[MSIS fit] Mode: Full-Fidelity
+[MSIS fit] Total truth samples: 60481
+[MSIS fit] Downsampled samples: 30241 (stride=2)
+[MSIS fit] Optimization: coarse geometric grid search + bounded local refinement
+[MSIS fit] coarse bc=0.001  objective=4.424513e+05
+[MSIS fit] coarse bc=0.1  objective=1.681093e+08
+[MSIS fit] WARNING: best coarse BC is on the LOWER bound
+[memory] msis_bc_fit                  parameter_fit  peak=    18.022 MB  retained=     1.419 MB
+[memory] propagation                  propagation    peak=     7.762 MB  retained=     5.183 MB
+[worker] wrote cache/measured_costs/msis_full_memory.json

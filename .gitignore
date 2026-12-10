@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Intermediate results of compute_dp_index.py (regenerated automatically; ~2-3 GB per set,
+# and the cache keys include local file paths and modification times, so they are not
+# portable between machines). cache/measured_costs/ is kept: it holds the timing and
+# memory measurements behind fig/computational_cost_measured.pdf.
+cache/*.pkl

@@ -1,0 +1,57 @@
+Reading SP3: SW_OPER_SP3ACOM_2__20240501T235942_20240502T235942_0203.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240502T235942_20240503T235942_0203.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240503T235942_20240504T235942_0203.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240504T235942_20240505T235942_0203.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240505T235942_20240506T235942_0203.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240506T235942_20240507T235942_0201.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240507T235942_20240508T235942_0201.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240508T235942_20240509T235942_0201.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240509T235942_20240510T235942_0201.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240510T235942_20240511T235942_0201.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240511T235942_20240512T235942_0201.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240512T235942_20240513T235942_0201.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240513T235942_20240514T235942_0201.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240514T235942_20240515T235942_0201.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240515T235942_20240516T235942_0201.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240516T235942_20240517T235942_0201.sp3
+[timing] ephemeris_prop_window        environment    wall=    0.0551 s  cpu=    0.0550 s  (n=7)
+Using Dp_est from JSON
+Using Dp_est from JSON
+Using Dp_est from JSON
+Using Dp_est from JSON
+Using Dp_est from JSON
+Using Dp_est from JSON
+Using Dp_est from JSON
+[timing] dp_index_load                environment    wall=    0.0017 s  cpu=    0.0015 s  (n=7)
+  [ok] Loaded 2 satellites
+  [ok] Loaded 2 satellites
+  [ok] Loaded 2 satellites
+  [ok] Loaded 2 satellites
+  [ok] Loaded 2 satellites
+  [ok] Loaded 2 satellites
+  [ok] Loaded 2 satellites
+[timing] target_tle_load              parameter_fit  wall=    0.0393 s  cpu=    0.0388 s  (n=7)
+Filtering TLEs for scale_sat computation: using last 7 days only
+  TLE window for scaling: 2024-05-02 00:00:00 -> 2024-05-09 00:00:00
+  TLE count: 2706 (filtered from 10158)
+Filtering TLEs for scale_sat computation: using last 7 days only
+  TLE window for scaling: 2024-05-02 00:00:00 -> 2024-05-09 00:00:00
+  TLE count: 2706 (filtered from 10158)
+Filtering TLEs for scale_sat computation: using last 7 days only
+  TLE window for scaling: 2024-05-02 00:00:00 -> 2024-05-09 00:00:00
+  TLE count: 2706 (filtered from 10158)
+Filtering TLEs for scale_sat computation: using last 7 days only
+  TLE window for scaling: 2024-05-02 00:00:00 -> 2024-05-09 00:00:00
+  TLE count: 2706 (filtered from 10158)
+Filtering TLEs for scale_sat computation: using last 7 days only
+  TLE window for scaling: 2024-05-02 00:00:00 -> 2024-05-09 00:00:00
+  TLE count: 2706 (filtered from 10158)
+Filtering TLEs for scale_sat computation: using last 7 days only
+  TLE window for scaling: 2024-05-02 00:00:00 -> 2024-05-09 00:00:00
+  TLE count: 2706 (filtered from 10158)
+Filtering TLEs for scale_sat computation: using last 7 days only
+  TLE window for scaling: 2024-05-02 00:00:00 -> 2024-05-09 00:00:00
+  TLE count: 2706 (filtered from 10158)
+[timing] dp_scale_fit                 parameter_fit  wall=    0.0039 s  cpu=    0.0039 s  (n=7)
+[timing] propagation                  propagation    wall=    2.2050 s  cpu=    2.2046 s  (n=7)
+[worker] wrote cache/measured_costs/dp_timing.json

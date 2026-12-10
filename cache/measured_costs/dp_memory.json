@@ -1,0 +1,69 @@
+{
+  "method": "dp",
+  "pass": "memory",
+  "steps": [
+    {
+      "name": "ephemeris_prop_window",
+      "phase": "environment",
+      "shared": true,
+      "peak_bytes": 813298,
+      "retained_bytes": 117958
+    },
+    {
+      "name": "dp_index_load",
+      "phase": "environment",
+      "shared": true,
+      "peak_bytes": 285051,
+      "retained_bytes": 134967
+    },
+    {
+      "name": "target_tle_load",
+      "phase": "parameter_fit",
+      "shared": false,
+      "peak_bytes": 5680155,
+      "retained_bytes": 736684
+    },
+    {
+      "name": "dp_scale_fit",
+      "phase": "parameter_fit",
+      "shared": false,
+      "peak_bytes": 401946,
+      "retained_bytes": 3192
+    },
+    {
+      "name": "propagation",
+      "phase": "propagation",
+      "shared": false,
+      "peak_bytes": 6299993,
+      "retained_bytes": 4677553
+    }
+  ],
+  "info": {
+    "scale_sat": -2.2711490540024305e-09,
+    "dp_index_source": "Dp_est",
+    "final_position_error_km": 260.39580765109025,
+    "n_rk4_steps": 20160
+  },
+  "setup": {
+    "import_s": 1.6228821250260808,
+    "sp3_load_and_frame_transform_s": 17.888763708993793
+  },
+  "scenario": {
+    "prop_start": "2024-05-09T00:00:00",
+    "prop_end": "2024-05-16T00:00:00",
+    "fit_window_days": 7.0,
+    "propagation_step_s": 30.0,
+    "msis_reference_sample_step_s": 60.0,
+    "msis_grid_points": 12,
+    "msis_max_refinement_evals": 20,
+    "fit_parallel_workers": 1,
+    "fast_frame_transform": true
+  },
+  "machine": {
+    "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+    "processor": "arm",
+    "python": "3.13.13",
+    "cpu_count": 14
+  },
+  "measured_at": "2026-11-30T12:02:15"
+}

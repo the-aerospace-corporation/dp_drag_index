@@ -1,0 +1,27 @@
+Reading SP3: SW_OPER_SP3ACOM_2__20240501T235942_20240502T235942_0203.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240502T235942_20240503T235942_0203.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240503T235942_20240504T235942_0203.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240504T235942_20240505T235942_0203.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240505T235942_20240506T235942_0203.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240506T235942_20240507T235942_0201.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240507T235942_20240508T235942_0201.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240508T235942_20240509T235942_0201.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240509T235942_20240510T235942_0201.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240510T235942_20240511T235942_0201.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240511T235942_20240512T235942_0201.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240512T235942_20240513T235942_0201.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240513T235942_20240514T235942_0201.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240514T235942_20240515T235942_0201.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240515T235942_20240516T235942_0201.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240516T235942_20240517T235942_0201.sp3
+[memory] ephemeris_prop_window        environment    peak=     0.813 MB  retained=     0.118 MB
+Using Dp_est from JSON
+[memory] dp_index_load                environment    peak=     0.285 MB  retained=     0.135 MB
+  [ok] Loaded 2 satellites
+[memory] target_tle_load              parameter_fit  peak=     5.680 MB  retained=     0.737 MB
+Filtering TLEs for scale_sat computation: using last 7 days only
+  TLE window for scaling: 2024-05-02 00:00:00 -> 2024-05-09 00:00:00
+  TLE count: 2706 (filtered from 10158)
+[memory] dp_scale_fit                 parameter_fit  peak=     0.402 MB  retained=     0.003 MB
+[memory] propagation                  propagation    peak=     6.300 MB  retained=     4.678 MB
+[worker] wrote cache/measured_costs/dp_memory.json

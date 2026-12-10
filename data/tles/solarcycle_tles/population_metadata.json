@@ -1,0 +1,9 @@
+{
+  "target_population": 100,
+  "min_altitude": 400.0,
+  "max_altitude": 900.0,
+  "num_bins": 10,
+  "start_date": "2014-01-01T00:00:00",
+  "end_date": "2025-01-01T00:00:00",
+  "objects": {}
+}

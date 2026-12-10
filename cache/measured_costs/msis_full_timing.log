@@ -1,0 +1,40 @@
+Reading SP3: SW_OPER_SP3ACOM_2__20240501T235942_20240502T235942_0203.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240502T235942_20240503T235942_0203.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240503T235942_20240504T235942_0203.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240504T235942_20240505T235942_0203.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240505T235942_20240506T235942_0203.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240506T235942_20240507T235942_0201.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240507T235942_20240508T235942_0201.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240508T235942_20240509T235942_0201.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240509T235942_20240510T235942_0201.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240510T235942_20240511T235942_0201.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240511T235942_20240512T235942_0201.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240512T235942_20240513T235942_0201.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240513T235942_20240514T235942_0201.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240514T235942_20240515T235942_0201.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240515T235942_20240516T235942_0201.sp3
+Reading SP3: SW_OPER_SP3ACOM_2__20240516T235942_20240517T235942_0201.sp3
+[timing] ephemeris_prop_window        environment    wall=    0.0545 s  cpu=    0.0545 s  (n=7)
+[timing] ephemeris_fit_window         environment    wall=    0.0544 s  cpu=    0.0542 s  (n=7)
+[timing] space_weather_load           environment    wall=    0.0469 s  cpu=    0.0466 s  (n=7)
+[MSIS fit] Fit window: 2024-05-02 00:00:00 -> 2024-05-09 00:00:00
+[MSIS fit] Fit span: 7.00 days
+[MSIS fit] Mode: Full-Fidelity
+[MSIS fit] Total truth samples: 60481
+[MSIS fit] Downsampled samples: 30241 (stride=2)
+[MSIS fit] Optimization: coarse geometric grid search + bounded local refinement
+[MSIS fit] coarse bc=0.001  objective=4.424513e+05
+[MSIS fit] coarse bc=0.0015199111  objective=3.541222e+05
+[MSIS fit] coarse bc=0.0023101297  objective=2.388405e+05
+[MSIS fit] coarse bc=0.0035111917  objective=1.074886e+05
+[MSIS fit] coarse bc=0.0053366992  objective=9.326155e+03
+[MSIS fit] coarse bc=0.0081113083  objective=9.506623e+04
+[MSIS fit] coarse bc=0.012328467  objective=7.698733e+05
+[MSIS fit] coarse bc=0.018738174  objective=3.059410e+06
+[MSIS fit] coarse bc=0.028480359  objective=9.479715e+06
+[MSIS fit] coarse bc=0.043287613  objective=2.610015e+07
+[MSIS fit] coarse bc=0.065793322  objective=6.744025e+07
+[MSIS fit] coarse bc=0.1  objective=1.681093e+08
+[timing] msis_bc_fit                  parameter_fit  wall=  106.8020 s  cpu=  106.7302 s  (n=1)
+[timing] propagation                  propagation    wall=    6.0143 s  cpu=    6.0135 s  (n=1)
+[worker] wrote cache/measured_costs/msis_full_timing.json
